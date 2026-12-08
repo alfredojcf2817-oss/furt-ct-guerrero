@@ -3,3 +3,6 @@
 label,button,h2,header,select,textarea,input:not([type=password]):not([type=email]):not([type=file]){text-transform:uppercase}input[type=email]{text-transform:none}
 
 #toasts{position:fixed;top:12px;right:12px;z-index:9999;width:min(420px,calc(100% - 24px));display:grid;gap:8px;pointer-events:none}.toast{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#222;border-left:6px solid #b91c1c;padding:12px;box-shadow:0 4px 20px #0004;border-radius:8px;overflow-wrap:anywhere}.toast.success{border-color:#15803d}.toast.warning{border-color:#d97706}.toast button{margin:0;padding:4px 10px}.record-error{color:#b91c1c}aside{position:fixed;bottom:0;right:0;max-width:100%;z-index:20}main{margin-bottom:75px}
+
+/* Credito de desarrollo global */
+body{min-height:100vh;display:flex;flex-direction:column}main{width:calc(100% - 20px);flex:1 0 auto} .app-footer{margin-top:auto;text-align:center;padding:16px 12px 80px;color:#666;font-size:13px;flex-shrink:0}.app-footer strong{color:#9D2449}
