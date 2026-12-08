@@ -1,1 +1,1 @@
-{"name":"eFURT","short_name":"eFURT","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f3ef","theme_color":"#9D2449","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name": "eFURT GUERRERO", "short_name": "eFURT GUERRERO", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f4f3ef", "theme_color": "#9D2449", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}], "id": "./"}

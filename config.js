@@ -1,1 +1,2 @@
-const API='https://script.google.com/macros/s/AKfycbz46XS7Oy_S9Tyf6zQJiuT-Ci6yK0c1uwOnoPc4Bfp8bPzppKUp3UjF8FzUaYNQiNzG/exec';
+const API='https://script.google.com/macros/s/AKfycbxNGdHrwJDquNoLwjK-N3UxKTFgVPinNWVw7zalZPwx_VLOrLtgfzb59N1HkHYqiwUd/exec';
+const ENTITY='GUERRERO', DB_NAME='efurt_gro';
